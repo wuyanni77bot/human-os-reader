@@ -1,0 +1,67 @@
+{
+  "month": "August 2026 · Month 1",
+  "theme": "Grace",
+  "inquiry": "What if transformation begins not with becoming better, but with receiving what cannot be earned?",
+  "items": [
+    {
+      "id": "book-nouwen",
+      "category": "Book",
+      "title": "The Return of the Prodigal Son",
+      "author": "Henri J. M. Nouwen",
+      "type": "Book",
+      "time": "Read slowly across the month",
+      "description": "Main book for Month 1. Read for grace, belonging, resentment, being loved, and the movement from younger son → elder son → father.",
+      "url": "https://www.penguinrandomhouse.com/books/122877/the-return-of-the-prodigal-son-by-henri-jm-nouwen/"
+    },
+    {
+      "id": "cac-radical-grace",
+      "category": "Read",
+      "title": "Radical Grace",
+      "author": "Center for Action and Contemplation",
+      "type": "Article collection",
+      "time": "5–10 min each",
+      "description": "Read 2–3 pieces from this theme during spare moments. Do not force completion.",
+      "url": "https://cac.org/themes/radical-grace/"
+    },
+    {
+      "id": "renovare-goodness",
+      "category": "Read",
+      "title": "Goodness from the Depths of Our Beings",
+      "author": "Dallas Willard · Renovaré",
+      "type": "Article",
+      "time": "10–15 min",
+      "description": "A useful counterpoint to self-improvement: transformation is deeper than performing correct behavior.",
+      "url": "https://renovare.org/articles/goodness-from-the-depths-of-our-beings"
+    },
+    {
+      "id": "luke-15",
+      "category": "Scripture",
+      "title": "Luke 15:11–32 · The Parable of the Prodigal Son",
+      "author": "Gospel of Luke",
+      "type": "Scripture",
+      "time": "10 min · reread freely",
+      "description": "The primary text behind this month. Read it more than once, without immediately translating it into Buddhist or Taoist concepts.",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%2015%3A11-32&version=NRSVUE"
+    },
+    {
+      "id": "bibleproject-luke",
+      "category": "Read",
+      "title": "Guide to the Gospel of Luke",
+      "author": "BibleProject",
+      "type": "Visual guide / article",
+      "time": "10–15 min",
+      "description": "Use this to place Luke 15 inside the larger story and vocabulary of Jesus rather than reading the parable in isolation.",
+      "url": "https://bibleproject.com/guides/book-of-luke/"
+    },
+    {
+      "id": "cac-everything-belongs",
+      "category": "Listen",
+      "title": "Everything Belongs",
+      "author": "Center for Action and Contemplation",
+      "type": "Podcast",
+      "time": "Optional · 1–2 episodes",
+      "description": "Only for quiet, attentive moments. No need to follow every episode or understand every religious term.",
+      "url": "https://cac.org/podcast/everything-belongs-podcast/"
+    }
+  ]
+}
