@@ -1,0 +1,272 @@
+{
+  "month": "August 2026 · Month 1",
+  "theme": "Grace",
+  "inquiry": "What if transformation begins not with becoming better, but with receiving what cannot be earned?",
+  "items": [
+    {
+      "id": "book-nouwen",
+      "category": "Book",
+      "title": "The Return of the Prodigal Son",
+      "author": "Henri J. M. Nouwen",
+      "type": "Book",
+      "time": "Read slowly across the month",
+      "description": "Main book for Month 1. Read for grace, belonging, resentment, being loved, and the movement from younger son → elder son → father.",
+      "url": "https://www.penguinrandomhouse.com/books/122877/the-return-of-the-prodigal-son-by-henri-jm-nouwen/"
+    },
+    {
+      "id": "cac-radical-grace",
+      "category": "Read",
+      "title": "Radical Grace",
+      "author": "Center for Action and Contemplation",
+      "type": "Article collection",
+      "time": "8 min Reader Edition",
+      "description": "A compact offline introduction to grace as gift, not achievement.",
+      "url": "https://cac.org/themes/radical-grace/",
+      "offline": {
+        "readTime": "8 min",
+        "intro": "Grace asks a destabilizing question: what if the deepest good in life is received before it is earned?",
+        "sections": [
+          {
+            "heading": "1. The basic Christian claim",
+            "paragraphs": [
+              "Grace is not primarily a reward for moral improvement. It is the prior gift of being loved, received, and held by God before a person can prove worthiness.",
+              "This reverses the ordinary merit logic of life: perform first, receive later. Christian grace begins with receiving, and transformation follows from that received love."
+            ]
+          },
+          {
+            "heading": "2. Why this challenges self-improvement",
+            "paragraphs": [
+              "A self-improvement system usually assumes that a better self can be built through enough insight, discipline, and effort. Grace does not deny effort, but it changes its source.",
+              "The question becomes less 'How do I make myself worthy?' and more 'What becomes possible when I stop organizing life around earning worth?'"
+            ],
+            "callout": "Grace is not the absence of practice. It is practice no longer used to purchase worth."
+          },
+          {
+            "heading": "3. Grace and surrender",
+            "paragraphs": [
+              "If life is fundamentally gift rather than possession, control becomes less central. Surrender is then not collapse or passivity; it is releasing the demand that reality justify itself according to my preferred form.",
+              "Christian surrender, however, is relational. It is not only letting go into uncertainty, but entrusting oneself to a God understood as loving."
+            ]
+          },
+          {
+            "heading": "4. Do not translate too quickly",
+            "paragraphs": [
+              "Grace can resemble compassion, acceptance, or non-attachment, but it is not simply interchangeable with them. In Christianity, grace is bound to relationship: God gives, the person receives, and life becomes response.",
+              "For this month, let the word 'grace' remain strange enough to challenge your existing categories."
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "term": "Grace",
+            "explanation": "Unearned divine gift: love, acceptance, and life received rather than achieved."
+          },
+          {
+            "term": "Merit",
+            "explanation": "The logic that worth, favor, or reward should correspond to performance."
+          },
+          {
+            "term": "Surrender",
+            "explanation": "A voluntary release of ultimate control into trust, not resignation."
+          }
+        ],
+        "reflection": "Where in my life do I still operate as if love, worth, rest, or belonging must be earned by performance?",
+        "note": "Original study summary inspired by the CAC Radical Grace theme; it does not reproduce CAC article text."
+      }
+    },
+    {
+      "id": "renovare-goodness",
+      "category": "Read",
+      "title": "Goodness from the Depths of Our Beings",
+      "author": "Dallas Willard · Renovaré",
+      "type": "Article",
+      "time": "10 min Reader Edition",
+      "description": "Why genuine transformation is deeper than performing correct behavior.",
+      "url": "https://renovare.org/articles/goodness-from-the-depths-of-our-beings",
+      "offline": {
+        "readTime": "10 min",
+        "intro": "Willard's central concern is formation: can goodness become the natural expression of a transformed person rather than a role maintained by effort?",
+        "sections": [
+          {
+            "heading": "1. Behavior is downstream",
+            "paragraphs": [
+              "A person can imitate desirable behavior without the underlying mind, desires, emotions, body habits, and relationships being transformed.",
+              "That creates a fragile moral life: the person appears patient until pressure rises, generous until scarcity is felt, peaceful until control is threatened."
+            ]
+          },
+          {
+            "heading": "2. The target is the whole person",
+            "paragraphs": [
+              "Christian spiritual formation works on the whole person: thought, feeling, will, body, social context, and the deep orientation of the self.",
+              "The goal is not merely to suppress bad outputs. It is to change the system from which those outputs arise."
+            ],
+            "callout": "Transformation is not acting like a different person. It is becoming the kind of person from whom different action increasingly flows."
+          },
+          {
+            "heading": "3. Effort versus earning",
+            "paragraphs": [
+              "Willard is known for distinguishing effort from earning. Grace is opposed to earning, not to effort.",
+              "Practice, discipline, prayer, silence, service, and study still matter—but not as payment for divine approval. They are conditions through which a person becomes more available to transformation."
+            ]
+          },
+          {
+            "heading": "4. Why this matters for an OS mindset",
+            "paragraphs": [
+              "A systems approach is useful when it helps us see how habits, attention, environment, emotion, and relationships interact. But it becomes another ego project if the hidden aim is total self-control.",
+              "Christian formation introduces a paradox: become responsible for practice while relinquishing the fantasy that the self can manufacture its own deepest transformation."
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "term": "Spiritual formation",
+            "explanation": "The long process by which a person's inner and outer life takes on a particular shape."
+          },
+          {
+            "term": "Effort",
+            "explanation": "Intentional participation in practices that make transformation more available."
+          },
+          {
+            "term": "Earning",
+            "explanation": "Treating spiritual value or divine favor as wages for performance."
+          }
+        ],
+        "reflection": "Which of my current growth practices are genuine training, and which may secretly be attempts to secure control, worth, or certainty?",
+        "note": "Original study summary based on themes associated with Dallas Willard's spiritual-formation teaching; not a reproduction of the Renovaré article."
+      }
+    },
+    {
+      "id": "luke-15",
+      "category": "Scripture",
+      "title": "Luke 15:11–32 · The Parable of the Prodigal Son",
+      "author": "Gospel of Luke",
+      "type": "Scripture",
+      "time": "8 min Reader Edition",
+      "description": "Read the primary story through the younger son, elder son, and father.",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%2015%3A11-32&version=NRSVUE",
+      "offline": {
+        "readTime": "8 min",
+        "intro": "This is a paraphrased study version of the story, not a Bible translation.",
+        "sections": [
+          {
+            "heading": "The story",
+            "paragraphs": [
+              "A younger son asks his father for his inheritance early, leaves home, and wastes it. When his resources are gone and he is reduced to desperation, he decides to return—not expecting restoration, only hoping to survive as a servant.",
+              "Before the son can repair his status, the father runs to meet him and restores him to the family. A celebration begins.",
+              "The elder son, who has remained dutiful and obedient, becomes angry. He interprets the father's generosity as injustice: he has worked faithfully, so why should the irresponsible brother receive celebration?",
+              "The father goes out to the elder son too. He does not reject his complaint. Instead, he reminds him that belonging has never been a wage: the relationship and the father's life were already available to him."
+            ]
+          },
+          {
+            "heading": "Three positions to inhabit",
+            "bullets": [
+              "Younger son: I have failed, therefore I am no longer worthy of full belonging.",
+              "Elder son: I have performed, therefore I deserve more.",
+              "Father: love moves toward both—the obvious failure and the hidden merit-accountant."
+            ]
+          },
+          {
+            "heading": "The deeper disturbance",
+            "paragraphs": [
+              "The parable destabilizes both rebellion and moral superiority. The younger son is lost through obvious departure; the elder son can also be lost while physically remaining at home.",
+              "Grace therefore threatens two identities at once: 'I am too bad to be loved' and 'I am good enough to have earned more love than others.'"
+            ],
+            "callout": "Both shame and entitlement can keep a person outside the feast."
+          },
+          {
+            "heading": "Why Nouwen stays with this story",
+            "paragraphs": [
+              "The mature movement is not only from lost child to accepted child. It is eventually toward becoming the kind of person who can extend the same non-transactional love to others.",
+              "Receiving grace and becoming graceful are therefore connected."
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "term": "Repentance",
+            "explanation": "More than guilt; a reorientation or return toward a different way of life."
+          },
+          {
+            "term": "Belonging",
+            "explanation": "In this story, relationship is offered before the son's status is repaired by achievement."
+          },
+          {
+            "term": "Resentment",
+            "explanation": "The elder son's pain when moral accounting meets generosity that ignores his ledger."
+          }
+        ],
+        "reflection": "In which situations do I become the younger son, and in which do I become the elder son?",
+        "note": "This is an original paraphrase and study commentary. Use Original for the full biblical text."
+      }
+    },
+    {
+      "id": "bibleproject-luke",
+      "category": "Read",
+      "title": "Guide to the Gospel of Luke",
+      "author": "BibleProject",
+      "type": "Visual guide / article",
+      "time": "8 min Reader Edition",
+      "description": "Place Luke 15 inside the larger narrative of Jesus.",
+      "url": "https://bibleproject.com/guides/book-of-luke/",
+      "offline": {
+        "readTime": "8 min",
+        "intro": "Luke presents Jesus not only as a teacher of private spirituality but as announcing a new kind of kingdom and social reality.",
+        "sections": [
+          {
+            "heading": "1. Luke's larger arc",
+            "paragraphs": [
+              "Luke repeatedly places Jesus among outsiders, the poor, the socially disqualified, religious insiders, women, tax collectors, and people considered morally compromised.",
+              "The recurring question is not merely 'Who behaves correctly?' but 'Who can receive God's kingdom, and what kind of reversal does that kingdom create?'"
+            ]
+          },
+          {
+            "heading": "2. Why Luke 15 belongs here",
+            "paragraphs": [
+              "The lost sheep, lost coin, and lost sons all explore recovery and joy over what was lost. The emphasis is relational restoration rather than abstract moral scoring.",
+              "The elder son's anger exposes how easily religion itself can become a merit system: obedience can be used as a claim against grace."
+            ]
+          },
+          {
+            "heading": "3. Kingdom as lived order",
+            "paragraphs": [
+              "In Luke, 'kingdom' is not only about an afterlife destination. It describes God's way of ordering reality becoming present in human life: generosity, forgiveness, reversal of status, care for the vulnerable, and allegiance beyond ego and social rank."
+            ]
+          },
+          {
+            "heading": "4. Keep one tension unresolved",
+            "paragraphs": [
+              "Do not reduce 'Kingdom of God' to psychological peace or a universal spiritual principle. Luke treats it as something bound to Jesus, God's action in history, and concrete social consequences.",
+              "That historical and relational dimension is one of the places where Christianity resists being flattened into a generic wisdom tradition."
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "term": "Kingdom of God",
+            "explanation": "God's reign or order becoming active in human life, not merely a place after death."
+          },
+          {
+            "term": "Reversal",
+            "explanation": "Luke often depicts status and moral expectations being overturned."
+          },
+          {
+            "term": "Restoration",
+            "explanation": "Recovery of relationship, place, and participation—not just cancellation of guilt."
+          }
+        ],
+        "reflection": "If grace became a social principle rather than only an inner feeling, what would it change in how I relate to people whose behavior I judge?",
+        "note": "Original study summary informed by the Gospel of Luke's major themes; not a reproduction of BibleProject content."
+      }
+    },
+    {
+      "id": "cac-everything-belongs",
+      "category": "Listen",
+      "title": "Everything Belongs",
+      "author": "Center for Action and Contemplation",
+      "type": "Podcast",
+      "time": "Optional · quiet moments",
+      "description": "Keep this as attentive listening rather than background audio.",
+      "url": "https://cac.org/podcast/everything-belongs-podcast/"
+    }
+  ]
+}

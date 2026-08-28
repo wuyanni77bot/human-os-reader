@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f5ef"><link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml"><title>Human OS Reader</title>
+<style>
+:root{--bg:#f7f5ef;--card:#fffdf8;--text:#232323;--muted:#6f6b62;--line:#ded9cf;--done:#e7efe5;--reading:#f1ead7;--quote:#f0ede5}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.58}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 56px}header{padding:14px 2px 18px;border-bottom:1px solid var(--line);margin-bottom:18px}
+h1,.theme h2,.reader h2,.reader-body h3{font-family:Georgia,"Times New Roman",serif}h1{font-size:30px;margin:0 0 4px}.sub,.meta,.small-note{color:var(--muted);font-size:13px}
+.theme,.item,.reader-body{background:var(--card);border:1px solid var(--line);border-radius:16px}.theme{padding:18px;margin:18px 0 22px}.theme h2,.reader h2{margin:0 0 8px;font-size:24px}
+.section{margin:28px 0}.section>h3{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}.item{padding:15px;margin:10px 0}
+.title{font-weight:650;font-size:17px}.desc{font-size:14px;margin:9px 0 12px;color:#45423c}.actions,.reader-actions{display:flex;gap:8px;flex-wrap:wrap}
+a.btn,button.btn{appearance:none;border:1px solid var(--line);background:white;color:var(--text);border-radius:10px;padding:9px 12px;font-size:14px;text-decoration:none;cursor:pointer;min-height:42px}
+button.primary{background:#2e2e2b;color:white;border-color:#2e2e2b}.active-reading{background:var(--reading)!important}.active-done{background:var(--done)!important}
+.progress{margin:18px 0 4px}.bar{height:8px;background:#e8e3d9;border-radius:999px;overflow:hidden}.fill{height:100%;background:#7f816f;width:0}.progress-text{font-size:13px;color:var(--muted);margin-top:6px}
+.note{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:30px}.reader{display:none}.reader.active{display:block}
+.reader-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.back{appearance:none;border:0;background:transparent;color:var(--text);font-size:15px;padding:8px 0;cursor:pointer}.reader-meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.reader-body{padding:22px 19px}.reader-body h3{font-size:20px;margin:26px 0 8px}.reader-body p{margin:0 0 15px}.reader-body li{margin:7px 0}
+.callout{background:var(--quote);border-radius:12px;padding:14px 15px;margin:18px 0;font-family:Georgia,"Times New Roman",serif;font-size:17px}
+.term{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}.term strong{display:block;margin-bottom:3px}
+.reflection{background:#f3f1ea;border-radius:12px;padding:15px;margin-top:18px}.reader-actions{margin-top:16px}.small-note{margin-top:12px}
+@media(max-width:520px){.wrap{padding-top:16px}h1{font-size:27px}.reader-body{padding:18px 15px}}
+</style></head>
+<body><div class="wrap">
+<div id="homeView"><header><h1>Human OS Reader</h1><div class="sub">A quiet queue for long-term reading.</div></header><div id="app"></div>
+<div class="note">Reading status is stored only on this device/browser. Offline Reader Editions are concise study versions, not reproductions of copyrighted originals.</div></div>
+<div id="readerView" class="reader" aria-live="polite"></div></div>
+<script>
+const DATA_URL="./2026-08.json",STATUS_KEY="human-os-reader-status-v2";let currentData=null;
+const esc=(s="")=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));
+function loadStatus(){try{return JSON.parse(localStorage.getItem(STATUS_KEY)||"{}")}catch(e){return{}}}
+function saveStatus(s){localStorage.setItem(STATUS_KEY,JSON.stringify(s))}
+function itemHTML(i,s){const st=s[i.id]||"unread";return `<div class="item" data-id="${esc(i.id)}"><div class="title">${esc(i.title)}</div><div class="meta">${esc(i.author||"")}${i.type?" · "+esc(i.type):""}${i.time?" · "+esc(i.time):""}</div>${i.description?`<div class="desc">${esc(i.description)}</div>`:""}<div class="actions">${i.offline?`<button class="btn primary read-offline" type="button">Read Offline</button>`:""}${i.url?`<a class="btn" href="${i.url}" target="_blank" rel="noopener">Original</a>`:""}<button class="btn status-btn ${st==="reading"?"active-reading":""}" data-state="reading" type="button">Reading</button><button class="btn status-btn ${st==="done"?"active-done":""}" data-state="done" type="button">Done</button></div></div>`}
+function renderHome(data){currentData=data;const s=loadStatus(),groups=["Book","Read","Scripture","Listen"];let h=`<div class="theme"><div class="sub">${esc(data.month)}</div><h2>${esc(data.theme)}</h2><p>${esc(data.inquiry)}</p><div class="progress"><div class="bar"><div class="fill" id="fill"></div></div><div class="progress-text" id="progressText"></div></div></div>`;
+for(const g of groups){const items=data.items.filter(x=>x.category===g);if(items.length)h+=`<section class="section"><h3>${g}</h3>${items.map(i=>itemHTML(i,s)).join("")}</section>`}
+document.getElementById("app").innerHTML=h;document.querySelectorAll(".read-offline").forEach(b=>b.onclick=()=>openReader(b.closest(".item").dataset.id));
+document.querySelectorAll(".status-btn").forEach(b=>b.onclick=()=>{const id=b.closest(".item").dataset.id,st=b.dataset.state,s=loadStatus();s[id]===st?delete s[id]:s[id]=st;saveStatus(s);renderHome(data)});updateProgress(data)}
+function updateProgress(data){const s=loadStatus(),total=data.items.length,done=data.items.filter(i=>s[i.id]==="done").length,p=total?Math.round(done/total*100):0;document.getElementById("fill").style.width=p+"%";document.getElementById("progressText").textContent=`${done} of ${total} completed · ${p}%`}
+function secHTML(x){let h=`<h3>${esc(x.heading)}</h3>`;if(x.paragraphs)h+=x.paragraphs.map(p=>`<p>${esc(p)}</p>`).join("");if(x.bullets)h+=`<ul>${x.bullets.map(b=>`<li>${esc(b)}</li>`).join("")}</ul>`;if(x.callout)h+=`<div class="callout">${esc(x.callout)}</div>`;return h}
+function openReader(id){const i=currentData.items.find(x=>x.id===id);if(!i||!i.offline)return;const r=i.offline,terms=(r.terms||[]).map(t=>`<div class="term"><strong>${esc(t.term)}</strong><div>${esc(t.explanation)}</div></div>`).join("");
+document.getElementById("homeView").style.display="none";const v=document.getElementById("readerView");v.className="reader active";v.innerHTML=`<div class="reader-top"><button class="back" id="backBtn" type="button">← Back to Month 1</button><div class="sub">${esc(r.readTime||"")}</div></div><div class="reader-meta">${esc(i.author||"")} · Reader Edition</div><h2>${esc(i.title)}</h2><div class="reader-body">${r.intro?`<div class="callout">${esc(r.intro)}</div>`:""}${(r.sections||[]).map(secHTML).join("")}${terms?`<h3>Christian vocabulary</h3>${terms}`:""}${r.reflection?`<div class="reflection"><strong>Reflection</strong><p>${esc(r.reflection)}</p></div>`:""}<div class="reader-actions">${i.url?`<a class="btn" href="${i.url}" target="_blank" rel="noopener">Open Original</a>`:""}<button class="btn" id="markDoneBtn" type="button">Mark Done</button></div><div class="small-note">${esc(r.note||"")}</div></div>`;
+document.getElementById("backBtn").onclick=closeReader;document.getElementById("markDoneBtn").onclick=()=>{const s=loadStatus();s[id]="done";saveStatus(s);closeReader();renderHome(currentData)};window.scrollTo(0,0)}
+function closeReader(){document.getElementById("readerView").className="reader";document.getElementById("readerView").innerHTML="";document.getElementById("homeView").style.display="block";window.scrollTo(0,0)}
+fetch(DATA_URL,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(renderHome).catch(()=>document.getElementById("app").innerHTML='<div class="theme"><h2>Could not load the reading list</h2><p>Confirm that 2026-08.json is beside index.html.</p></div>');
+if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+</script></body></html>
